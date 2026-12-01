@@ -42,66 +42,64 @@ const undergraduate = people.filter(
       {faculty.map((member) => (
         <article class="person-card">
 
-          <div class="person-photo">
-            {member.photo ? (
+          {member.photo && (
+            <div class="person-photo">
               <img
-               src={member.photo}
-               alt={`${member.name}のプロフィール写真`}
+                src={member.photo}
+                alt={`${member.name}のプロフィール写真`}
               />
-            ) : (
-              "Photo"
-            )}
-          </div>
+            </div>
+          )}
 
           <div class="person-info">
 
-          <p class="person-position">
-            {member.position}
-          </p>
-
-          <h3>{member.name}</h3>
-
-          <p class="person-name-kana">
-            {member.kana}
-          </p>
-
-          {member.affiliation && (
-            <p class="person-affiliation">
-              {member.affiliation}
+            <p class="person-position">
+              {member.position}
             </p>
-          )}
 
-          {member.email && (
-            <p class="person-email">
-              E-mail: <strong>{member.email}</strong>
+            <h3>{member.name}</h3>
+
+            <p class="person-name-kana">
+              {member.kana}
             </p>
-          )}
+
+            {member.affiliation && (
+              <p class="person-affiliation">
+                {member.affiliation}
+              </p>
+            )}
+
+            {member.email && (
+              <p class="person-email">
+                E-mail: <strong>{member.email}</strong>
+              </p>
+            )}
 
             {(member.profileUrl || member.scholarUrl) && (
               <p>
                 {member.profileUrl && (
-                   <a
-                     href={member.profileUrl}
-                     target="_blank"
-                     rel="noopener noreferrer"
-                   >
-                     researchmap
-                   </a>
+                  <a
+                    href={member.profileUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    researchmap
+                  </a>
                 )}
 
-            {member.profileUrl && member.scholarUrl && " / "}
+                {member.profileUrl && member.scholarUrl && " / "}
 
-              {member.scholarUrl && (
-                <a
-                  href={member.scholarUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  Google Scholar
-                </a>
-              )}
-            </p>
-          )}
+                {member.scholarUrl && (
+                  <a
+                    href={member.scholarUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Google Scholar
+                  </a>
+                )}
+              </p>
+            )}
 
           </div>
 
