@@ -10,6 +10,7 @@ export interface Member {
   position: string;
   name: string;
   kana: string;
+  affiliation?: string;
   email?: string;
   researchTopic?: string;
   profileUrl?: string;
