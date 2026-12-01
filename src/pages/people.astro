@@ -55,21 +55,27 @@ const undergraduate = people.filter(
 
           <div class="person-info">
 
-            <p class="person-position">
-              {member.position}
+          <p class="person-position">
+            {member.position}
+          </p>
+
+          <h3>{member.name}</h3>
+
+          <p class="person-name-kana">
+            {member.kana}
+          </p>
+
+          {member.affiliation && (
+            <p class="person-affiliation">
+              {member.affiliation}
             </p>
+          )}
 
-            <h3>{member.name}</h3>
-
-            <p class="person-name-kana">
-              {member.kana}
+          {member.email && (
+            <p class="person-email">
+              E-mail: <strong>{member.email}</strong>
             </p>
-
-            {member.email && (
-              <p class="person-email">
-                E-mail: <strong>{member.email}</strong>
-              </p>
-            )}
+          )}
 
             {(member.profileUrl || member.scholarUrl) && (
               <p>
