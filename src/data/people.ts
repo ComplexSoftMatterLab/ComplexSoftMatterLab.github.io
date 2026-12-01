@@ -30,6 +30,14 @@ export const people: Member[] = [
   },
 
   {
+    category: "faculty",
+    position: "招へい教員 / Visiting Faculty",
+    name: "四方 志",
+    kana: "しかた こころ",
+    affiliation: "富山大学 / University of Toyama",
+  },
+  
+  {
     category: "doctoral",
     position: "D1",
     name: "吉川 航平",
