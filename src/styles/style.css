@@ -1083,3 +1083,7 @@ footer a:hover {
     gap: 10px;
   }
 }
+
+.person-card.no-photo .person-info {
+  grid-column: 2;
+}
