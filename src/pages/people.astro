@@ -40,7 +40,7 @@ const undergraduate = people.filter(
     <div class="people-grid">
 
       {faculty.map((member) => (
-        <article class="person-card">
+        <article class={`person-card ${member.photo ? "" : "no-photo"}`}>
 
           {member.photo && (
             <div class="person-photo">
