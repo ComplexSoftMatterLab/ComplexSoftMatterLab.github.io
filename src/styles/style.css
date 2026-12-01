@@ -1115,4 +1115,8 @@ footer a:hover {
     font-size: 2.2rem;
   }
 
+   
+   .person-card.no-photo .person-info {
+     grid-column: 1 / -1;
+   }
 }
