@@ -12,6 +12,7 @@ export const news: NewsItem[] = [
     category: "Conference",
     title: "京都大学基礎物理学研究所で開催された国際ワークショップにおいて招待講演を行いました",
     body: 'Workshop "From Glasses to Life: Non-equilibrium Physics of Complex Matter" 「ガラスから生命へ：複雑系の非平衡物理学」で、金教授が招待講演を行いました。',
+  },
   {
     date: "2026-10-07",
     category: "Conference",
